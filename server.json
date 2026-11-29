@@ -1,0 +1,49 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.the-business-engineer/be-mcp",
+  "title": "The Business Engineer",
+  "description": "Business Engineer frameworks: business models, AI value chain, moats, work loops, live SEC data.",
+  "websiteUrl": "https://businessengineer.ai",
+  "repository": {
+    "url": "https://github.com/the-business-engineer/be-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "be-mcp",
+      "version": "0.2.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "BE_MCP_SEC_USER_AGENT",
+          "description": "Your name and contact email for SEC EDGAR requests (required by the SEC for the EDGAR tools), e.g. 'Jane Doe jane@company.com'",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "BE_MCP_OFFLINE",
+          "description": "Set to 1 to disable the EDGAR tools and all network calls",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "BE_MCP_TIER",
+          "description": "open = frameworks + SEC EDGAR connector (default); members = Business Engineer live dataset (coming soon)",
+          "default": "open",
+          "choices": [
+            "open",
+            "members"
+          ],
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

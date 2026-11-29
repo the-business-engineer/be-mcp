@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "be-mcp"
+version = "0.2.0"
+description = "The Business Engineer's analysis frameworks as an MCP server: business model maps, AI value chain, moat checks, Work Loop Canvas, unit economics, with public SEC EDGAR data fetched at run time."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "The Business Engineer" }]
+keywords = ["mcp", "model-context-protocol", "ai", "business-model", "strategy", "frameworks", "sec-edgar", "business-engineer", "claude"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+be-mcp = "be_mcp.cli:main"
+
+[project.urls]
+Homepage = "https://businessengineer.ai"
+Repository = "https://github.com/the-business-engineer/be-mcp"
+Issues = "https://github.com/the-business-engineer/be-mcp/issues"
+Changelog = "https://github.com/the-business-engineer/be-mcp/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/be_mcp"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/be_mcp", "tests", "README.md", "LICENSE", "NOTICE", "CHANGELOG.md", "server.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

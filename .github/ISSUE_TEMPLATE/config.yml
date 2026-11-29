@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Business Engineer membership and members tier
+    url: https://businessengineer.ai/subscribe
+    about: Questions about membership and the members tier (coming soon).
+  - name: Security vulnerability
+    url: https://github.com/the-business-engineer/be-mcp/security/advisories/new
+    about: Report security problems privately, not as a public issue.

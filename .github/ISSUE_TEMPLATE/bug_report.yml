@@ -1,0 +1,33 @@
+name: Bug report
+description: The server fails to start, crashes, or a client cannot use it.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: be-mcp version
+      description: Output of `be-mcp --version`
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: MCP client
+      options: [Claude Desktop, Claude Code, Cursor, VS Code, ChatGPT, Other]
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS and Python version
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output of `be-mcp --self-test` and any error messages
+      render: text

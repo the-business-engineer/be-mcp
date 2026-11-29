@@ -1,0 +1,13 @@
+Business Engineer MCP (be-mcp)
+Copyright 2026 The Business Engineer (businessengineer.ai)
+
+This product includes software and framework text written by The Business Engineer.
+
+The Work Loop Canvas, its Scale Gates and Work Loop Map are by Gennaro Cuofano / The Business Engineer,
+published at https://github.com/the-business-engineer/work-loop-canvas (skill under the MIT License,
+book under CC BY 4.0). Credit: "Gennaro Cuofano, The Business Engineer, businessengineer.ai".
+
+SEC EDGAR data is fetched at run time from the U.S. Securities and Exchange Commission's public APIs. It is not
+part of this distribution. This project is not affiliated with or endorsed by the SEC.
+
+"The Business Engineer" and "FourWeekMBA" are trademarks of their owner and are not licensed by this distribution.

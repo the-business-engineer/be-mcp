@@ -1,0 +1,15 @@
+name: Feature request
+description: A new tool, a better answer shape, or a client integration.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: The question you want to ask your assistant
+      description: Start from the question, e.g. "Which layer of the AI value chain is the bottleneck for this market?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What the tool or answer should look like
